@@ -35,7 +35,12 @@
             activity.
           </p>
         </div>
-        <div class="pill">Planned</div>
+        <div class="page-actions">
+          <button class="button primary disabled" type="button" aria-disabled="true">
+            Create fund
+          </button>
+          <div class="pill">Planned</div>
+        </div>
       </section>
 
       <section class="section">
@@ -50,6 +55,48 @@
       </section>
 
       <section class="section">
+        <div class="section-label">Fund status</div>
+        <div class="empty-state">
+          <h3>No funds created yet</h3>
+          <p>
+            This workspace will store each fund entity and its operating
+            context. Additions will appear here once configured.
+          </p>
+          <p class="meta">TODO: define onboarding flow and timelines.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-label">Fund list (preview)</div>
+        <div class="list-preview">
+          <div class="list-preview-header">
+            <div>Fund</div>
+            <div>Vintage</div>
+            <div>Status</div>
+            <div>Last updated</div>
+          </div>
+          <div class="list-preview-row">
+            <div class="skeleton medium"></div>
+            <div class="skeleton short"></div>
+            <div class="skeleton short"></div>
+            <div class="skeleton medium"></div>
+          </div>
+          <div class="list-preview-row">
+            <div class="skeleton medium"></div>
+            <div class="skeleton short"></div>
+            <div class="skeleton short"></div>
+            <div class="skeleton medium"></div>
+          </div>
+          <div class="list-preview-row">
+            <div class="skeleton medium"></div>
+            <div class="skeleton short"></div>
+            <div class="skeleton short"></div>
+            <div class="skeleton medium"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
         <div class="section-label">Planned focus</div>
         <div class="card">
           <div class="list">
@@ -57,14 +104,6 @@
             <div>Capital activity tracking with audit history.</div>
             <div>Governance notes and key dates.</div>
           </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-label">Current state</div>
-        <div class="card">
-          <h3>No fund records yet</h3>
-          <p class="meta">TODO: define onboarding flow and timelines.</p>
         </div>
       </section>
     </main>
